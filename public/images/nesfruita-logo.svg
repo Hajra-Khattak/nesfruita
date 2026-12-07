@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Nesfruita Fruita Vitals Gold Logo">
+  <defs>
+    <linearGradient id="goldOrange" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fe932c" />
+      <stop offset="55%" stop-color="#c64f00" />
+      <stop offset="100%" stop-color="#7b2f00" />
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="34" y1="8" x2="52" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5d8a3a" />
+      <stop offset="100%" stop-color="#2f5219" />
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="34" r="22" fill="url(#goldOrange)" />
+  <circle cx="32" cy="34" r="18.5" stroke="#fff8f5" stroke-opacity="0.35" stroke-width="1.2" />
+  <path d="M32 19C32 19 37 26.5 37 32.5C37 35.8 34.8 38.5 32 38.5C29.2 38.5 27 35.8 27 32.5C27 26.5 32 19 32 19Z" fill="#fff8f5" fill-opacity="0.92" />
+  <path d="M32 12C35 7.5 42.5 6.5 47 9.5C44.5 14 38 15.5 32 12Z" fill="url(#leafGrad)" />
+  <path d="M23 44.5C25.5 47 28.6 48.2 32 48.2C35.4 48.2 38.5 47 41 44.5" stroke="#fff8f5" stroke-opacity="0.7" stroke-width="1.5" stroke-linecap="round" />
+</svg>
