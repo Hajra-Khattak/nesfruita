@@ -213,7 +213,7 @@ export default function ShowcaseSections() {
                   <img
                     alt="Macro close-up photography of sun-drenched Valencia oranges with dew droplets, freshly cut juicy orange wedges splashing into sparkling clear juice droplets, sunny orchard in soft blurred background"
                     className="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
-                    src="/images/cold-extracted-oranges.jpg"
+                    src="/images/valencia-golden-hour.jpg"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#201a18]/90 via-[#201a18]/40 to-transparent" />
                   {/* Overlay Editorial Caption */}
@@ -669,8 +669,9 @@ export default function ShowcaseSections() {
                       <img
                         alt="A luxury dark bottle of Alphonso Mango gold nectar standing elegantly beside fresh golden mango slices against a moody obsidian studio backdrop with warm gilded amber lighting"
                         className="h-52 w-full object-cover rounded-lg"
-                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuB06YlqD7KblxDIWeQWrjLOPdm0VgbsT-vJEay7Wq6F4g2fm1beeTwEU18zTLGGQF0GDnEwglTLEjF4HiUI6wgGPkcGx2ICsAYwJbcRq5RU2qirR2mWTbzFkOxRbHOeEd1K9lVngeavW0aVr92wzNTgCN5Eyulf2dhsWY1JmIqaix3CiPQMSMO4SCtngD_52hLpJqDAdq1vAoYEwM8bVQvB1IwntBQcHJRCue4bPdE"
+                        src="/images/cold-mangoes.jpg"
                       />
+                     
                     </div>
                     <div>
                       <span className="font-label-md text-label-md text-outline uppercase tracking-wider block font-bold">
